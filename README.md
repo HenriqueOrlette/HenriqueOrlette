@@ -1,5 +1,4 @@
-## Welcome to my GitHub!
-I'm Henrique Bergami Orlette! 😁
+## Welcome to my GitHub! 😁
 
 <!--
 **HenriqueOrlette/HenriqueOrlette** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
